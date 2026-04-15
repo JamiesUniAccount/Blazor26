@@ -2,3 +2,26 @@ C:\Users\Edwina.Sweeney\Downloads\Blazor26\Blazor26\BlazorApp2026\BlazorApp2026.
 C:\Users\Edwina.Sweeney\OneDrive - Atlantic TU\Asp.net 2024\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Edwina.Sweeney\OneDrive - Atlantic TU\Asp.net 2024\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Edwina.Sweeney\OneDrive - Atlantic TU\Asp.net 2024\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\OneDrive - Atlantic TU\ASP.Net Development\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\OneDrive - Atlantic TU\ASP.Net Development\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\OneDrive - Atlantic TU\ASP.Net Development\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DylanGreene-STUDENT\OneDrive - Atlantic TU\ASP.Net Development\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\OneDrive - Atlantic TU\Year 3\Semester 2\ASP\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\OneDrive - Atlantic TU\Year 3\Semester 2\ASP\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\OneDrive - Atlantic TU\Year 3\Semester 2\ASP\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\OneDrive - Atlantic TU\Year 3\Semester 2\ASP\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JamieMcConnell-STUDE\source\repos\Blazor26\BlazorApp2026\BlazorApp2026.Client\obj\Debug\net8.0\staticwebassets.build.json
